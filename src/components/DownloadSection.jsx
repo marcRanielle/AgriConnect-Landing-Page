@@ -53,7 +53,7 @@ const DownloadSection = () => {
           </div>
 
           <p className="download-version mt-8 text-sm">
-            Latest Version 2.4.0 | Requires Android 8.0+
+            Latest Version 1.5.0 | Requires Android 8.0+
           </p>
         </motion.div>
       </div>
