@@ -1,0 +1,362 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-green-50 text-gray-800 antialiased;
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.hero {
+    --primary: #085524;
+    --primary-hover: #15803d;
+    --secondary: #1e293b;
+    --accent: #22c55e;
+
+    --bg-light: #ffffff;
+    --bg-dark: #111827;
+    --bg-green-soft: #70e292;
+
+    --gradient-hero: linear-gradient(to bottom right, #9bccaa, #fdfdfd);
+
+    background: var(--gradient-hero);
+}
+
+.hero-blob-primary {
+    background-color: rgba(22, 163, 74, 0.1);
+}
+
+.hero-blob-accent {
+    background-color: rgba(34, 197, 94, 0.2);
+}
+
+.hero-badge {
+    background: rgba(255, 255, 255, 0.5);
+    border-color: #bbf7d0;
+    color: var(--primary);
+}
+
+.hero-text-primary {
+    color: var(--primary);
+}
+
+.hero-text-secondary {
+    color: var(--secondary);
+}
+
+.hero-btn-primary {
+    background: var(--primary);
+    color: white;
+    box-shadow: 0 10px 24px rgba(22, 163, 74, 0.3);
+    transition: 0.2s ease;
+}
+.hero-btn-primary:hover {
+    background: var(--primary-hover);
+    transform: translateY(-4px);
+}
+
+.hero-btn-secondary {
+    background: white;
+    color: var(--secondary);
+    border-color: #bbf7d0;
+    transition: 0.2s ease;
+}
+.hero-btn-secondary:hover {
+    background: #f0fdf4;
+    transform: translateY(-4px);
+}
+
+.hero-phone {
+    background: var(--bg-dark);
+    border-color: var(--bg-dark);
+}
+
+.hero-phone-screen {
+    background: var(--bg-light);
+}
+
+.hero-phone-header {
+    background: var(--primary);
+}
+
+.hero-phone-circle {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.hero-phone-line {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.hero-card {
+    background: var(--bg-green-soft);
+}
+
+.hero-floating-element {
+    background: var(--accent);
+}
+
+.hero-circle-1 {
+    border: 1px solid rgba(34, 197, 94, 0.4);
+}
+
+.hero-circle-2 {
+    border: 1px solid rgba(34, 197, 94, 0.25);
+}
+
+.promo-poster {
+    background-color: #ffffff;
+    --color-primary: #16a34a;
+    --color-accent: #22c55e;
+}
+
+.promo-title {
+    color: #1e293b; 
+}
+
+/* Glassmorphism background for each poster */
+.promo-glass {
+    background: linear-gradient(to right, var(--color-primary), var(--color-accent));
+    opacity: 0.2;
+    filter: blur(20px);
+}
+
+.download-section {
+    --primary: #16a34a;
+    --primary-hover: #1c5832;
+    --accent: #082c16;
+    --secondary-bg: #1e293b;
+    --text-green-light: #bbf7d0;
+
+    background-color: var(--secondary-bg);
+    color: white;
+    position: relative;
+}
+
+.download-bg-pattern {
+    background: var(--primary);
+    opacity: 0.1;
+    transform: skewX(12deg) translateX(80px);
+}
+
+.download-title {
+    color: white;
+}
+
+.download-subtitle {
+    color: var(--text-green-light);
+}
+
+.download-btn-play {
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 1rem 2rem;
+    border-radius: 1rem;
+    transition: all 0.2s ease;
+}
+.download-btn-play:hover {
+    background: rgba(12, 71, 17, 0.5);
+    transform: scale(1.05);
+}
+
+.download-btn-apk {
+    background: var(--primary);
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 1rem;
+    transition: all 0.2s ease;
+    box-shadow: 0 10px 25px rgba(22, 163, 74, 0.2);
+}
+.download-btn-apk:hover {
+    background: var(--primary-hover);
+    transform: scale(1.05);
+}
+
+.download-btn-small {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: #d1fae5;
+    letter-spacing: 1px;
+}
+.download-btn-large {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.download-icon-accent {
+    color: var(--accent);
+}
+.download-icon-white {
+    color: white;
+}
+
+.download-version {
+    color: rgba(187, 247, 208, 0.6); 
+}
+
+.contact-section {
+    --primary: #16a34a;
+    --primary-hover: #15803d;
+    --secondary-text: #1e293b;
+    --contact-icon-bg: #bbf7d0;
+    --contact-input-border: #e5e7eb;
+    --form-border: #16a34a;
+
+    background-color: #f9fafb;
+    color: var(--secondary-text);
+}
+
+.contact-title {
+    color: var(--secondary-text);
+}
+.contact-subtitle {
+    color: #6b7280;
+}
+
+.contact-info {
+    background: #ffffff;
+    border-color: #f3f4f6;
+}
+.contact-info-title {
+    color: var(--secondary-text);
+}
+
+/* Contact Item */
+.contact-item-title {
+    font-weight: 600;
+    color: #374151; 
+}
+.contact-icon {
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    color: var(--primary);
+}
+.bg-contact-icon {
+    background-color: var(--contact-icon-bg);
+}
+
+.contact-form {
+    background: #ffffff;
+    border-color: var(--form-border);
+}
+.contact-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #374151;
+}
+.contact-input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid var(--contact-input-border);
+    outline: none;
+    transition: all 0.2s ease;
+}
+.contact-input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 2px rgba(22, 163, 74, 0.2);
+}
+.contact-textarea {
+    resize: none;
+}
+
+.contact-btn {
+    width: 100%;
+    background: var(--primary);
+    color: white;
+    font-weight: bold;
+    padding: 1rem;
+    border-radius: 1rem;
+    box-shadow: 0 10px 25px rgba(22, 163, 74, 0.3);
+    transition: all 0.2s ease;
+}
+.contact-btn:hover {
+    background: var(--primary-hover);
+    transform: translateY(-4px);
+}
+
+.footer-section {
+    --primary: #16a34a;
+    --primary-hover: #15803d;
+    --secondary-bg: #1e293b;
+    --text-light: #bbf7d0;
+    background-color: var(--secondary-bg);
+    color: var(--text-light);
+}
+
+/* Brand / Logo */
+.footer-logo-icon {
+    background-color: rgba(22, 163, 74, 0.2);
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    transition: all 0.2s ease;
+}
+.footer-logo:hover .footer-logo-icon {
+    background-color: var(--primary);
+}
+.footer-leaf {
+    color: var(--primary);
+    transition: color 0.2s ease;
+}
+.footer-logo:hover .footer-leaf {
+    color: white;
+}
+
+/* Description */
+.footer-description {
+    color: rgba(187, 247, 208, 0.7);
+}
+
+/* Social Icons */
+.footer-social {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    color: white;
+    transition: all 0.2s ease;
+}
+.footer-social:hover {
+    background-color: var(--primary);
+    color: white;
+}
+
+/* Headings & Links */
+.footer-heading {
+    color: white;
+    font-weight: bold;
+    font-size: 1.125rem;
+}
+.footer-link {
+    color: rgba(255, 255, 255, 0.8);
+    transition: color 0.2s ease;
+}
+.footer-link:hover {
+    color: var(--primary);
+}
+
+/* Bottom Footer */
+.footer-bottom {
+    border-color: rgba(4, 120, 87, 0.7); 
+    color: rgba(187, 247, 208, 0.5);
+}
+.footer-bottom-link {
+    color: rgba(187, 247, 208, 0.5);
+    transition: color 0.2s ease;
+}
+.footer-bottom-link:hover {
+    color: white;
+}
+
+
+
